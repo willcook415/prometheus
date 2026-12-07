@@ -2,14 +2,20 @@
 
 ## Founding documents
 
-The founder supplied the programme brief and approved the mission statement. OpenAI Codex assisted with drafting and checking these documents and preparing the Git history reset. This assistance does not constitute independent scientific review. Responsibility for the programme’s public record rests with the founder.
+William Cook founded Prometheus, supplied the programme brief and approved the mission statement. OpenAI Codex assisted with drafting and checking these documents and preparing the Git history reset. This assistance does not constitute independent scientific review. Cook is responsible for the programme’s public record.
 
-## Affiliations, funding and interests
+## Affiliations, funding and competing interests
 
-Prometheus is an independent research programme. The founding record claims no institutional affiliation or endorsement. The founder has supplied no declaration of funding sources or material conflicts of interest for this record. Their status is therefore undeclared.
+Project Prometheus is an independent research programme founded and operated by William Cook, a mechanical engineering student at the University of Leeds. His educational affiliation is personal; Prometheus is not affiliated with, funded by or endorsed by the University.
 
-For each research publication, the responsible human must identify relevant affiliations, sources of financial or in-kind support, and interests that could materially affect the work. State any funder’s role in design, analysis or publication. Record material AI assistance and update declarations when circumstances change.
+As of December 2026, Prometheus is self-funded and receives no external research funding, sponsorship or grants. No external organisation directs its research agenda, methodology, conclusions or publication decisions.
+
+The founder undertakes paid freelance AI evaluation work and has previously undertaken AI-related contracting and technical internship roles. These activities are separate from Prometheus. There are no ongoing financial arrangements with former AI employers and no relevant equity holdings or other investment interests declared.
+
+Prometheus does not use confidential commercial information, proprietary evaluation materials or restricted datasets obtained through the founder's professional activities.
+
+Relevant professional relationships, financial interests, funding arrangements and other material competing interests will be disclosed in individual research publications where applicable. This declaration will be updated as circumstances change.
 
 ## Licensing
 
-Licensing is pending a founder decision. No software or research licence has been adopted.
+See the [licensing policy](README.md#licensing) for the terms that apply to each category of material.
